@@ -1,0 +1,29 @@
+{
+  "units": {"time": "hours", "money": "CNY", "budget_period": "90 minutes"},
+  "b_H": 8.0,
+  "baseline": {
+    "Q": 450.0, "b": 8.0, "beta": 20.0,
+    "T_cb": 0.75, "wait_cb": 0.08333333333333333,
+    "T_rh": 0.6666666666666666, "wait_rh": 0.0,
+    "T_sav": 0.6333333333333333, "wait_sav": 0.0, "alpha_sav": 0.0,
+    "c_cb_departure": 20.0, "departures": 9, "c_rh": 3.0, "c_sav": 2.0, "I": 505.24
+  },
+  "scenarios": {
+    "Baseline": {},
+    "beta=10": {"beta": 10},
+    "beta=25": {"beta": 25},
+    "b_S=6": {"b": 6},
+    "b_S=12": {"b": 12},
+    "c_SAV=1": {"c_sav": 1},
+    "c_SAV=3": {"c_sav": 3},
+    "T_SAV=40 min": {"T_sav": 0.6666666666666666},
+    "T_SAV=42 min": {"T_sav": 0.7},
+    "T_SAV=45 min": {"T_sav": 0.75},
+    "alpha=1": {"alpha_sav": 1},
+    "alpha=2": {"alpha_sav": 2},
+    "w_RH=w_SAV=5 min": {"wait_rh": 0.08333333333333333, "wait_sav": 0.08333333333333333},
+    "w_RH=5, w_SAV=8 min": {"wait_rh": 0.08333333333333333, "wait_sav": 0.13333333333333333},
+    "Mapped b_S=16": {"b": 16},
+    "Joint stress": {"beta": 10, "alpha_sav": 2, "T_sav": 0.75}
+  }
+}
